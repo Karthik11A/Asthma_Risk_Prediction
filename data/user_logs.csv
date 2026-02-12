@@ -1,0 +1,4 @@
+username,timestamp,prediction,unstable_probability
+karthik,2025-12-14 21:11:30.781387,stable,0.0008954271139792
+karthik,2025-12-14 21:12:39.818342,unstable,0.85
+Amy,2026-02-03 13:49:06.440806,stable,0.008234369833688679
